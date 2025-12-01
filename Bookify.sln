@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{058B47ED-D04F-49BB-89F7-E136507DAAC1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bookify.Domain", "Bookify.Domain\Bookify.Domain.csproj", "{EC09B5C6-CC85-40E8-993A-D13166B7041D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bookify.Application", "Bookify.Application\Bookify.Application.csproj", "{8F097D3E-E414-47AA-853D-C39551451566}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC09B5C6-CC85-40E8-993A-D13166B7041D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC09B5C6-CC85-40E8-993A-D13166B7041D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC09B5C6-CC85-40E8-993A-D13166B7041D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC09B5C6-CC85-40E8-993A-D13166B7041D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F097D3E-E414-47AA-853D-C39551451566}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F097D3E-E414-47AA-853D-C39551451566}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F097D3E-E414-47AA-853D-C39551451566}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F097D3E-E414-47AA-853D-C39551451566}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EC09B5C6-CC85-40E8-993A-D13166B7041D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8F097D3E-E414-47AA-853D-C39551451566} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {574CA4AE-5774-4900-8F13-E4BE7F0068C5}
+	EndGlobalSection
+EndGlobal
